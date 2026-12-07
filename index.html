@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
-<meta name="description" content="">
-<meta name="author" content="">
+<meta name="description" content="Hung-Ming Tsai (蔡鴻銘) — Senior Full-Stack & Product-minded Engineer">
+<meta name="author" content="Hung-Ming Tsai">
 
 <title>Hung-Ming Tsai | Product-minded Engineer</title>
 
@@ -29,7 +29,7 @@
         <div class="row">
             <nav class="col-md-3 col-sm-4 well well-wrapper">
                 <div class="text-center avatar"></div>
-                <p style="margin-bottom: 20px;">嗨！你好，我叫鴻銘，我是產品導向軟體工程師。<br><br>我擅長從完整的業務流程出發，打造解決實際問題的軟體產品，並持續改善第一線使用者的工作效率。<br><br>相較於鑽研技術本身，我更在意技術如何轉化為產品價值與營運效益。</p>
+                <p style="margin-bottom: 20px;">嗨！你好，我叫鴻銘，是擁有逾 10 年 Ruby on Rails 實戰經驗的產品導向軟體工程師。<br><br>我擅長從完整的業務流程出發，打造解決實際問題的軟體產品，並持續在效能調校、金流帳務、雲端降本與長期系統演進上為團隊帶來實質效益。<br><br>相較於鑽研技術本身，我更在意技術如何務實地轉化為產品價值與營運效益。</p>
 
                 <h5 class="subtitle">目錄</h5>
                 <ul>
@@ -55,14 +55,15 @@
                         <div id="work" class="well">
                             <h2>主要成果</h2>
                             <ul class="no-padding-left">
-                                <h3><a target="_blank" href="https://www.zuyou.com.tw" alt="Zuyou">租寓</a>：房屋出租平台暨租賃管理系統</h3>
+                                <h3><a target="_blank" href="https://www.zuyou.com.tw" alt="Zuyou">租寓 Zuyou</a>：房屋出租平台暨租賃管理系統</h3>
+                                <p>服務 <strong>10+ 個活躍包租代管品牌、管理全台逾千間房源</strong>，每年處理<strong>近億元租金帳務</strong>。</p>
                                 <ul>
-                                    <li>我負責規劃房客可完成全套租屋手續的雙語平台，並於管理端提供房東、房東助手分工協作管理。</li>
-                                    <li><strong>利用 AI 在一週內</strong>翻新前端舊架構、擺脫技術債。</li>
-                                    <li>曾經擔任資訊部門主管，與 2 位工程師協作，負責<strong>整合需求、探索規格</strong>。</li>
-                                    <li>串接整合<strong>外部 API</strong>：藍新金流、Mypay 第三方支付、兆豐金流、Ragic (Excel式企業雲端資料庫)、台科電智慧電表。</li>
-                                    <li>將公司系統從僅供台北使用的架構擴展到全台六都分公司皆可一起使用。</li>
-                                    <li>我曾接手外包團隊的程式，解決不堪使用的效能、延伸架構滿足新需求。</li>
+                                    <li><strong>多品牌平台與線上簽約核心</strong>：負責規劃並長期演進雙語租屋平台，將系統從台北擴展至全台六都多品牌共用；涵蓋線上與現場行動簽約、多版本契約條文、續約自動轉押金，以及高風險異動的交易回滾保護。</li>
+                                    <li><strong>搜尋效能與 Redis 快取治理</strong>：重構房源搜尋與房客表快取架構，導入清晨錯峰暖身與離線全量快照驗證（確保行為零誤差才上線），將正式站搜尋延遲 <strong>p50 從 1.7 秒壓至 107ms、p90 從 10 秒壓至 168ms</strong>，徹底消除 Redis 記憶體滿載與每日 key 驅逐問題。</li>
+                                    <li><strong>雲端架構遷移與大幅降本</strong>：主導由 Heroku 遷至 Linode VPS（Docker + Kamal），<strong>雲端主機費用降低逾 70% 且日常負載減半</strong>；零中斷完成 CarrierWave → ActiveStorage → Cloudflare R2 搬遷，並以 GoodJob 快慢佇列隔離取代 delayed_job。</li>
+                                    <li><strong>多元金流、IoT 電表與 ERP 整合</strong>：整合藍新、MyPay、兆豐銀行虛擬帳號（實作 V1/V2 雙版本檢查碼平滑切換與自動對帳），並依會計實務提供報稅與對帳報表<strong>一鍵匯出</strong>；串接台科電預付電表，設計非同步狀態機處理外部 API 超時並防止重複儲值；建立 Ragic ERP 雙向同步與異常自癒機制，以官網資料為準讓業務團隊不必等工程排程即可因應政策自行產出報表。</li>
+                                    <li><strong>外包接手救火、跨代升級與資安防護</strong>：接手外包遺留系統，清查修補既有漏洞並建立<strong>上千個自動化測試</strong>與 CI 關卡；零停機完成 Ruby 2.2 → 3.3、Rails 4.2 → 7.0 跨代升級，並主動修補資安弱點（如封鎖 libvips CVE-2026-66066）與跨品牌權限隔離。</li>
+                                    <li><strong>跨部門協作與 AI 工程實踐</strong>：與 2 位資深工程師協作期間，擔任各部門與工程間的規格窗口並透過 PR Review 維持架構一致性；制定 AI 開發規範與驗證流程（<code>AGENTS.md</code>），安全完成 ViewComponent 退場與十年舊刊登流程重構。</li>
                                 </ul>
 
                                 <hr>
@@ -74,20 +75,19 @@
                                         <ol>
                                             <li>遊戲橘子集團 <a target="_blank" href="https://cso.beanfun.com/">絕對武力</a> 官方網站：負責專案管理、後端 API 協調及部分前端工程。
                                                 <ul>
-                                                    <li>我負責與遊戲橘子內部 MIS 制定後台操作邏輯及後端 Api，並設定 Postman mock server 方便夥伴一同開發。</li>
-                                                    <li>工程部分我與前端夥伴協作開發。</li>
+                                                    <li>與遊戲橘子內部 MIS 制定後台操作邏輯及後端 API，並建立 Postman mock server 讓前端夥伴平行開發。</li>
+                                                    <li>設計相容舊有資料結構的 API，並協助部分前端互動開發。</li>
                                                 </ul>
                                             </li>
                                             <li>四合願 <a target="_blank" href="https://fourdesire.polish-design.com.tw/">時間拖延器</a> 上市暖身網站：
                                                 <ul>
-                                                    <li>此網站為小遊戲，因此我透過 GTM 客製化搜集數據，方便客戶行銷部門透過數字理解使用者投入時間、遊戲過程數據。</li>
+                                                    <li>透過 GTM 客製化追蹤小遊戲互動數據，協助行銷團隊掌握使用者投入時間與行為轉換。</li>
                                                 </ul>
                                             </li>
                                             <li><a target="_blank" href="http://wassup.com.tw/">Wassup 貓砂</a> 購物網站：
                                                 <ul>
-                                                    <li>前端為 Rails SSR 混搭 Vue.js 製作。</li>
-                                                    <li>自動化測試包含全站購物邏輯，Vue.js 的部分以 Capybara 測試。</li>
-                                                    <li>購物功能上我設計了可彈性發貨的不固定頻率訂閱方案，提升客戶回購率並讓公司現金流更健康。</li>
+                                                    <li>採用 Rails SSR 搭配 Vue.js，並以 Capybara 覆蓋全站購物邏輯自動化測試。</li>
+                                                    <li>設計可彈性調整發貨週期的訂閱制方案，提升客戶回購率與公司現金流穩定度。</li>
                                                 </ul>
                                             </li>
                                         </ol>
@@ -96,12 +96,11 @@
 
                                 <hr>
 
-                                <h3>跨境物流管理系統</h3>
+                                <h3>跨境物流管理系統（獨立接案）</h3>
                                 <ul>
-                                    <li>創造一B2B物流訂單管理系統，解決原本無法按時出貨的窘境。</li>
-                                    <li>採用現代化的網站架構，節省了 90% 的系統費用。</li>
-                                    <li>系統邏輯基於原本作業流程，所有員工無痛上手。</li>
-                                    <li>還有其他類似經驗：精密加工生產管理系統、配件銷售統計及報價分析</li>
+                                    <li>打造 B2B 物流訂單管理系統，將與報關行協作效率<strong>從數天縮短至數小時</strong>，解決無法按時出貨的痛點。</li>
+                                    <li>採用現代化 Web 架構，相較坊間套裝方案<strong>節省 90% 系統成本</strong>；邏輯貼合既有作業流程，讓員工無痛上手。</li>
+                                    <li>同類企業系統經驗：精密加工生產／庫存管理系統、配件銷售統計及報價分析系統。</li>
                                 </ul>
                             </ul>
                         </div>
@@ -111,12 +110,12 @@
                     <div class="col-md-6 col-xs-12 wells-wrapper">
                         <div id="tool" class="well">
                             <h2>專業技能</h2>
-                            <h3>網站開發及規劃</h3>
+                            <h3>網站開發與系統維運</h3>
                             <ul>
-                                <li>使用工具：Ruby on Rails 4/5/6/7, Claude Code, Minitest, Bootstrap 3/4/5, Javascript, Scss, Git</li>
-                                <li>伺服器相關：Debian, AWS, Cloudflare, Tailscale</li>
-                                <li>協作工具：Github, Slack</li>
-                                <li>開發環境：Mac, Linux, Docker</li>
+                                <li><strong>後端與資料</strong>：Ruby on Rails (4–7), PostgreSQL, Redis, GoodJob, Pundit, Minitest, REST API / Webhook</li>
+                                <li><strong>前端互動</strong>：Hotwire (Turbo / Stimulus), JavaScript, Bootstrap (3–5), SCSS, esbuild</li>
+                                <li><strong>基礎設施</strong>：Docker, Kamal, Debian Linux, Linode, Cloudflare (R2 / Tunnel), AWS (S3), GitHub Actions, Tailscale</li>
+                                <li><strong>開發與協作</strong>：Git, GitHub, Claude Code (AI 協作工程), Slack</li>
                             </ul>
                         </div>
                         <hr class="visible-xs">
@@ -125,18 +124,18 @@
 
                             <h3>2015 年後</h3>
                             <ul>
+                                <li>Zuyou 租寓：長期負責平台規劃、核心開發、效能治理與維運。</li>
                                 <li>Polish Design：深度與前端、設計合作，致力於打造獨特體驗。</li>
-                                <li>自行接案：物流系統開發及規劃、銷售系統開發及規劃、品牌官網重新塑造。</li>
+                                <li>自行接案：跨境物流系統開發及規劃、銷售系統開發及規劃、品牌官網重新塑造。</li>
                                 <li>貝殼放大：與設計師合作改版群眾觀點，優化文章閱讀動線。</li>
-                                <li>Zuyou 租客平台：了解房東需求，負責網站規劃、開發及維護。</li>
                                 <li>信為精密：生產管理系統、庫存管理系統規劃、開發及改版。</li>
                                 <li>三角洲電器科技：負責數據統整及銷售分析，並協助優化行政流程、導入 ERP。</li>
                             </ul>
 
                             <h3>2015 年前</h3>
                             <ul>
-                                <li>國立交通大學 電控工程所畢 <br class="visible-md-block">( 2011 ~ 2013 )</li>
-                                <li>國立清華大學 動力機械系畢 <br class="visible-md-block">( 2007 ~ 2011 )</li>
+                                <li>國立交通大學 電控工程所碩士 <br class="visible-md-block">( 2011 ~ 2013 )</li>
+                                <li>國立清華大學 動力機械系學士 <br class="visible-md-block">( 2007 ~ 2011 )</li>
                             </ul>
                         </div>
                         <hr class="visible-xs">
@@ -146,8 +145,8 @@
                         <div id="about" class="well">
                             <h2>自我介紹</h2>
                             <ul>
-                                <li>男性，37 歲，土生土長台中人</li>
-                                <li>推薦的書：<a href="https://basecamp.com/shapeup" target="_blank">Shape Up</a> by Basecamp。</li>
+                                <li>土生土長台中人，機械與電控背景轉職軟體工程</li>
+                                <li>推薦的書：<a href="https://basecamp.com/shapeup" target="_blank">Shape Up</a> by Basecamp</li>
                                 <li>最近玩的遊戲：潛水員戴夫</li>
                             </ul>
                         </div>
@@ -156,9 +155,9 @@
                         <div id="culture" class="well">
                             <h2>我的文化</h2>
                             <ul>
-                                <li>學習資源以英文為主，中文為輔</li>
-                                <li>喜歡邏輯推理</li>
-                                <li>注重事物本質，不過度追求潮流</li>
+                                <li>學習資源以英文一手文件為主，中文為輔</li>
+                                <li>重視證據與邏輯推理，不憑感覺猜測問題</li>
+                                <li>注重事物本質，務實取捨、不過度設計</li>
                             </ul>
                         </div>
                     </div>
@@ -180,7 +179,7 @@
             <div class="col-md-3 col-sm-12 well well-wrapper">
                 <div class="text-center avatar hidden-print"></div>
 
-                <p style="margin-bottom: 20px;">Hey! I'm Hungmi. I met Rails when I was a mechanical engineer. I have helped many clients to be way more productive than their competitors. I have experiences with full stack developement in Ruby on Rails, and communications with stakeholders.</p>
+                <p style="margin-bottom: 20px;">Hi, I'm Hungmi — a product-minded Senior Web Developer with 10+ years of hands-on Ruby on Rails experience.<br><br>I focus on turning real business workflows into reliable software, with measurable results in system performance, payment automation, cloud cost reduction, and long-term maintainability.</p>
 
                 <h5 class="subtitle hidden-print">Online presence</h5>
                 <ul class="hidden-print">
@@ -199,54 +198,55 @@
                             <ul class="no-padding-left">
                                 <h3 class="h4">
                                     <span class="hidden-print">
-                                        <a target="_blank" href="https://www.zuyou.com.tw" alt="Zuyou">Zuyou</a>: international house rental platform
+                                        <a target="_blank" href="https://www.zuyou.com.tw" alt="Zuyou">Zuyou</a>: Property Management &amp; Rental Platform
                                     </span>
                                     <span class="visible-print">Zuyou</span>
                                 </h3>
+                                <p>Multi-tenant rental platform serving <strong>10+ brands and 1,000+ units</strong> across Taiwan (<strong>nearly NT$100M</strong> in annual rent transactions).</p>
                                 <ul>
-                                    <li>Architected a bilingual rental platform enabling end-to-end online leasing, with collaborative landlord and assistant management.</li>
-                                    <li>Modernized legacy front-end architecture using AI-assisted development to reduce technical debt.</li>
-                                    <li>Led a 4-person IT team remotely, collaborating across a 40-person organization to deliver features, streamline workflows, and grow website traffic.</li>
-                                    <li>Integrated payment, database, and smart metering APIs, including NewebPay, Mypay, Mega Bank, Ragic, and Taiwan Techno Electric.</li>
-                                    <li>Revitalized an underperforming outsourced codebase by optimizing performance and extending the architecture for evolving business needs.</li>
+                                    <li><strong>Platform &amp; E-Contracting</strong>: Built and scaled a bilingual leasing platform from Taipei to 6 major cities, supporting online/mobile e-contracting, versioned clauses, automated renewals with deposit transfer, and rollback safeguards for high-risk updates.</li>
+                                    <li><strong>Search &amp; Redis Performance</strong>: Re-architected search and tenant-list caching with off-peak warming and full-dataset parity snapshots, cutting search latency <strong>p50 from 1.7s to 107ms and p90 from 10s to 168ms</strong> while eliminating daily Redis evictions.</li>
+                                    <li><strong>Cloud Migration &amp; Cost Reduction</strong>: Migrated from Heroku to Linode VPS (Docker + Kamal), <strong>cutting hosting costs by 70%+ while halving server load</strong>; moved attachments zero-downtime to ActiveStorage + Cloudflare R2 and adopted GoodJob.</li>
+                                    <li><strong>Payments, IoT &amp; ERP Integrations</strong>: Integrated NewebPay, MyPay, MegaBank virtual accounts (auto-reconciliation &amp; one-click accounting exports), DAE smart meters (async state machine preventing duplicate top-ups), and self-healing Ragic ERP sync so business teams self-serve reports.</li>
+                                    <li><strong>Legacy Rescue, Upgrades &amp; Security</strong>: Took over an outsourced codebase, fixed defects, and built <strong>1,000+ tests</strong> with CI; led zero-downtime upgrades (Ruby 2.2 → 3.3, Rails 4.2 → 7.0), multi-tenant Pundit isolation, and security fixes (CVE-2026-66066).</li>
+                                    <li><strong>Collaboration &amp; AI Engineering</strong>: Partnered with two senior engineers as the domain bridge and PR reviewer; used AI coding guardrails (<code>AGENTS.md</code>) to safely retire ViewComponent and modernize a 10-year-old listing flow.</li>
                                 </ul>
 
                                 <hr>
 
                                 <h3 class="h4">
                                     <span class="hidden-print">
-                                        <a target="_blank" href="https://polish-design.com.tw/">Polish Design</a>: freelance agency
+                                        <a target="_blank" href="https://polish-design.com.tw/">Polish Design</a>: Co-founder &amp; Backend Engineer
                                     </span>
-                                    <span class="visible-print">Polish Design</span>
+                                    <span class="visible-print">Polish Design — Co-founder &amp; Backend Engineer</span>
                                 </h3>
                                 <ol>
                                     <li>Rebuilt <a target="_blank" href="https://cso.beanfun.com/">the Counter-Strike Online official website</a> for the Gamania Group.
                                         <ul>
-                                            <li>Negotiated with product owners to ensure all requirements are met <strong>under great developer experiences</strong>.</li>
-                                            <li>Designed APIs to support the new website while also <strong>compatible with the legacy data</strong>.</li>
-                                            <li>Developed the front end and animations.</li>
+                                            <li>Aligned requirements with internal MIS teams and set up Postman mock servers to unblock parallel frontend development.</li>
+                                            <li>Designed APIs powering the new website while remaining <strong>backward-compatible with legacy data</strong>.</li>
                                         </ul>
                                     </li>
-                                    <li><a target="_blank" href="https://fourdesire.polish-design.com.tw/">Delaytimer</a>: warm up marketing for a new mobile app by <a target="_blank" href="https://fourdesire.com">Fourdesire</a>.
+                                    <li><a target="_blank" href="https://fourdesire.polish-design.com.tw/">Delaytimer</a>: launch campaign microsite for <a target="_blank" href="https://fourdesire.com">Fourdesire</a>.
                                         <ul>
-                                            <li>Analyzed the user sessions with Google Tag Manager to prove we have exceed the client's expectations.</li>
-                                            <li>Improved attendees engagement of the online demo day with APIs built on AWS Lambda and DynamoDB.</li>
+                                            <li>Implemented custom Google Tag Manager tracking to quantify player engagement and prove campaign performance exceeded targets.</li>
+                                            <li>Built interactive demo-day APIs on AWS Lambda and DynamoDB to boost attendee engagement.</li>
                                         </ul>
                                     </li>
-                                    <li><a target="_blank" href="http://wassup.com.tw/">Wassup</a>: E-commerce
+                                    <li><a target="_blank" href="http://wassup.com.tw/">Wassup</a>: E-commerce platform.
                                         <ul>
-                                            <li>Implemented a <strong>flexible and refundable</strong> subscription service which increases customer retention to the next level.</li>
-                                            <li>Collaborated with a Vue.js developer to provide excellent user experiences under minimum cost, also tested with Capybara to deliver high quality results.</li>
+                                            <li>Designed a <strong>flexible, refundable subscription model</strong> that improved customer retention and cash flow.</li>
+                                            <li>Built Rails SSR + Vue.js checkout flows backed by end-to-end Capybara tests.</li>
                                         </ul>
                                     </li>
                                 </ol>
 
                                 <hr>
 
-                                <h3 class="h4">Logistic management system</h3>
+                                <h3 class="h4">Cross-Border Logistics Management System (Freelance)</h3>
                                 <ul>
-                                    <li>Improved the work efficiency with customs brokers <strong>from few days to few hours.</strong></li>
-                                    <li>Integrated with the current workflow seamlessly and <strong>saved 90% cost</strong> compared to general industry solutions.</li>
+                                    <li>Reduced customs broker coordination turnaround <strong>from several days to a few hours</strong>, eliminating shipment delays.</li>
+                                    <li>Matched existing staff workflows for zero-friction onboarding while <strong>saving 90% cost</strong> compared to off-the-shelf solutions.</li>
                                 </ul>
                             </ul>
                         </div>
@@ -256,12 +256,22 @@
                     <div class="col-md-6 col-xs-12 wells-wrapper">
                         <div id="tool" class="well">
                             <h2>Skills</h2>
-                            <h3 class="h4">Web Development</h3>
+                            <h3 class="h4">Engineering &amp; Infrastructure</h3>
                             <ul>
-                                <li>Technologies: Ruby on Rails 4/5/6/7, Claude Code, Minitest, Bootstrap 3/4/5, Javascript, Scss, Git</li>
-                                <li>Servers: Debian, AWS, Cloudflare, Tailscale</li>
-                                <li>Tools：Github, Slack</li>
-                                <li>Environments：Mac, Linux, Docker</li>
+                                <li><strong>Backend &amp; Data</strong>: Ruby on Rails (4–7), PostgreSQL, Redis, GoodJob, Pundit, Minitest, REST APIs / Webhooks</li>
+                                <li><strong>Frontend</strong>: Hotwire (Turbo / Stimulus), JavaScript, Bootstrap (3–5), SCSS, esbuild</li>
+                                <li><strong>Infrastructure</strong>: Docker, Kamal, Debian Linux, Linode, Cloudflare (R2 / Tunnel), AWS (S3), GitHub Actions, Tailscale</li>
+                                <li><strong>Workflow</strong>: Git, GitHub, Claude Code (AI-assisted engineering), Slack</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-xs-12 wells-wrapper">
+                        <div id="education" class="well">
+                            <h2>Education</h2>
+                            <ul>
+                                <li><strong>M.S. in Electrical and Control Engineering</strong><br>National Chiao Tung University (2011 – 2013)</li>
+                                <li><strong>B.S. in Power Mechanical Engineering</strong><br>National Tsing Hua University (2007 – 2011)</li>
                             </ul>
                         </div>
                     </div>
